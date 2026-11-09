@@ -15,7 +15,8 @@
 !/README.md
 !/assets/
 
-# Inside assets/, ignore everything except the profile photo and CV
+# Inside assets/, ignore everything except the profile photo, CV, and link preview image
 assets/*
 !assets/profile.jpg
 !assets/MK_CV.pdf
+!assets/og-image.jpg
