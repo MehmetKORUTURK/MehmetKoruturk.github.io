@@ -9,14 +9,16 @@
 !/.nojekyll
 !/index.html
 !/404.html
-!/style.css
-!/script.js
 !/robots.txt
 !/README.md
 !/assets/
 
-# Inside assets/, ignore everything except the profile photo, CV, and link preview image
+# Inside assets/, ignore everything except the stylesheet, script, CV, and the two images
 assets/*
-!assets/profile.jpg
+!assets/css/
+!assets/js/
+!assets/img/
 !assets/MK_CV.pdf
-!assets/og-image.jpg
+assets/img/*
+!assets/img/profile.jpg
+!assets/img/og-image.jpg
